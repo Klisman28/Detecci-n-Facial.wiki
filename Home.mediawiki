@@ -9,6 +9,32 @@ Reconocer rostros se ha asociado tradicionalmente a un aspecto particular de una
 Nuestro proyecto se basa cuando se quiere encontrar la identidad de una persona utilizando una base de datos. Este tipo de sistemas no necesitan hacer un reconocimiento en tiempo real.
 
 Detallaremos las entradas y salida del proyecto:
-      * Entrada: Matriz de pixeles que conforman la imagen 
+
+    * Entrada: Matriz de pixeles que conforman la imagen
+ Preprocesado “cuidadoso”: no dañar en exceso la imagen.
+ Reducción de la información efectiva con la que trabajar:
+☺ Ocupar menos memoria y ganar en velocidad de clasificación.
+/ Puede empeorar la calidad de la clasificación.
+⇒ ¡Compromiso!
+
+ Núcleo: compuesto por memorias RAM.
+ Bits organizados en direcciones (filas) y posiciones dentro de
+cada dirección (columnas).
+ Píxeles agrupados de forma aleatoria
+ Todos los grupos con el mismo número de píxeles: “n-tuplas”.
  
+Un ejemplo:
+Entrada: fotografía de 800X600 = 480.000
+píxeles en tono de grises de 8 bits (256 niveles)
+Î 480.000 X 256 = 1,2·10
+8 posibilidades
+ Preproceso: se aplica el umbral
+Î 480.000 X 2 = 960.000 posibilidades
+ 5 personas a reconocer
+ Entrenamiento: 3 imágenes por persona.
+Requiere pocas muestras:
+ Gran cantidad de píxeles en cada imagen
+ Utilización de red booleana basada en bits en
+memorias en vez de pesos en los enlaces
+
 
