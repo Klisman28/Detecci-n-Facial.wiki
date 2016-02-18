@@ -2,6 +2,7 @@
 
 # Integrantes:
 Josue Alexander Gomez Lopez 1656411
+
 Klisman Oved Aguirre 
 
 # Descripción:
