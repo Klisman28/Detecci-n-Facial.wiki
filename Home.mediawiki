@@ -37,4 +37,7 @@ Requiere pocas muestras:
  Utilización de red booleana basada en bits en
 memorias en vez de pesos en los enlaces
 
+   *Salida 
+Finalmente, una vez que se han realizado las etapas de preprocesamiento y extracción de características, se procede ha realizar el objetivo principal del sistema: el reconocimiento. De manera general, la etapa de reconocimiento consiste en obtener una salida del sistema como respuesta a un conjunto de estímulos dados como entrada (patrones).
+
 
