@@ -1,0 +1,7 @@
+El presente proyecto diseño de una aplicación red neuronal artificial. Se trata de redes neuronales como reconocimiento estático de patrones para luego desarrollar la aplicación.
+ 
+Para el reconocimiento de rostros se usan dos bases de datos de rostros una propuesta y otra creada, por medio de la adquisición de datos.
+
+El reconocimiento de rostros es muy fácil para un ser humano. Esto podría hacer pensar que enseñarle a
+una computadora como reconocer diferentes rostros es una tarea sencilla, pero
+desafortunadamente esto no es así 
