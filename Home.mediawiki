@@ -1,7 +1,14 @@
-El presente proyecto diseño de una aplicación red neuronal artificial. Se trata de redes neuronales como reconocimiento estático de patrones para luego desarrollar la aplicación.
- 
+El presente proyecto diseño de una aplicación red neuronal artificial. Se trata de redes neuronales como reconocimiento estático de patrones para luego desarrollar la aplicación. 
 Para el reconocimiento de rostros se usan dos bases de datos de rostros una propuesta y otra creada, por medio de la adquisición de datos.
+El reconocimiento de rostros es muy fácil para un ser humano. Esto podría hacer pensar que enseñarle a una computadora como reconocer diferentes rostros es una tarea sencilla, pero desafortunadamente esto no es así.
 
-El reconocimiento de rostros es muy fácil para un ser humano. Esto podría hacer pensar que enseñarle a
-una computadora como reconocer diferentes rostros es una tarea sencilla, pero
-desafortunadamente esto no es así 
+Las Wavelets son herramientas matemáticas para analizar una imagen en el dominio de la frecuencia. Estas operan en un sector localizado de la imagen, con el fin de extraer características puntuales de ésta para realizar su análisis.
+
+Reconocer rostros se ha asociado tradicionalmente a un aspecto particular de una actividad más general: reconocimiento de imágenes, es el enfoque puramente perceptual que deja de lado los aspectos cognitivos.
+
+Nuestro proyecto se basa cuando se quiere encontrar la identidad de una persona utilizando una base de datos. Este tipo de sistemas no necesitan hacer un reconocimiento en tiempo real.
+
+Detallaremos las entradas y salida del proyecto:
+      * Entrada: Matriz de pixeles que conforman la imagen 
+ 
+
