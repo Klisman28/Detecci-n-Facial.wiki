@@ -1,0 +1,11 @@
+* Accesible: Porque tendremos todo la información de la imagen, eliminando la información innecesaria para mejorar el rendimiento del entrenamiento, solo tendremos la información del rostro esto para poder extraer las características.
+
+* Determinista: Primero evaluaría los datos que se están presentando para poder identificar si a alguien le corresponde el rostro, cuando identifique el rostro, este marcara o dirá a quién pertenece el rostro.
+
+* No Episódico: Es no episódico, ya que su único trabajo o labor es reconocer el rostro y a quien le pertenece, si es que pertenece o no.
+
+*  Discreto: Ya que evaluaría los datos que está recibiendo y en un determinado momento reconocer o no el rostro ademas contiene un conjunto finito de patrones o características que extrae de la imagen.
+
+*Estático: Es estático ya que no existe otro elemento que le impida llegar a su objetivo que es reconocer el rostro, y el ambiente no cambiaría mientras se reconoce el rostro en la imagen.
+
+* Un solo Agente: Ya que al evaluar y extraer características de  la imagen solo es una Inteligencia Artificial.
