@@ -6,6 +6,6 @@
 
 *  Discreto: Ya que evaluaría los datos que está recibiendo y en un determinado momento reconocer o no el rostro ademas contiene un conjunto finito de patrones o características que extrae de la imagen.
 
-*Estático: Es estático ya que no existe otro elemento que le impida llegar a su objetivo que es reconocer el rostro, y el ambiente no cambiaría mientras se reconoce el rostro en la imagen.
+* Estático: Es estático ya que no existe otro elemento que le impida llegar a su objetivo que es reconocer el rostro, y el ambiente no cambiaría mientras se reconoce el rostro en la imagen.
 
 * Un solo Agente: Ya que al evaluar y extraer características de  la imagen solo es una Inteligencia Artificial.
