@@ -20,3 +20,5 @@ Se representara la imagen como una matriz de pixeles de color negro o escala de 
 3. Datos de Salida 
 
 Sera como un booleano que dará como resultado un verdadero/falso
+
+![](https://github.com/Klisman28/Detecci-n-Facial/blob/master/imagenes/boolean-true-false.png?raw=true)
