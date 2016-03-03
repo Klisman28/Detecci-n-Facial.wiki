@@ -1,5 +1,5 @@
 1. Datos de Entrada 
-Los datos de entrada para la Neurona serán las imágenes completas de la persona:
+Los datos de entrada para la Neurona serán las imágenes normalizadas de la persona:
 
 ![](https://github.com/Klisman28/Detecci-n-Facial/blob/master/imagenes/LOHF8764.jpg?raw=true)
 
@@ -19,6 +19,6 @@ Se representara la imagen como una matriz de pixeles de color negro o escala de 
 
 3. Datos de Salida 
 
-Sera como un booleano que dará como resultado un verdadero/falso
+Después de que reconozca el rostro los datos de salida sera el nombre a quien le pertenece el rostro, y si no se reconoce el rostro o no identifica ningún rostro, el dato de salida sera "ninguno".
 
 ![](https://github.com/Klisman28/Detecci-n-Facial/blob/master/imagenes/boolean-true-false.png?raw=true)
