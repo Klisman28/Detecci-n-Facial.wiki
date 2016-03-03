@@ -1,6 +1,5 @@
 1. Datos de Entrada 
 Los datos de entrada para la Neurona serán las imágenes completas de la persona:
-```````![](https://github.com/Klisman28/Detecci-n-Facial.git)```````
 
 
 2. Las imágenes normalizadas son solo la imagen del rostro y llevándolo a un tamaño estándar
