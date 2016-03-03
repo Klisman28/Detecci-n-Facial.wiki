@@ -13,5 +13,3 @@ Se representara la imagen como una matriz de pixeles de color negro o escala de 
 3. Datos de Salida 
 
 Después de que reconozca el rostro los datos de salida sera el nombre a quien le pertenece el rostro, y si no se reconoce el rostro o no identifica ningún rostro, el dato de salida sera "ninguno".
-
-![](https://github.com/Klisman28/Detecci-n-Facial/blob/master/imagenes/boolean-true-false.png?raw=true)
