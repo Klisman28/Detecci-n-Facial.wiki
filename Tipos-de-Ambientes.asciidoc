@@ -1,6 +1,6 @@
 * Accesible: Porque tendremos todo la información de la imagen, eliminando la información innecesaria para mejorar el rendimiento del entrenamiento, solo tendremos la información del rostro esto para poder extraer las características.
 
-* Determinista: Primero evaluaría los datos que se están presentando para poder identificar si a alguien le corresponde el rostro, cuando identifique el rostro, este marcara o dirá a quién pertenece el rostro.
+* No Determinista: Primero evaluaría los datos que se están presentando para poder identificar si a alguien le corresponde el rostro, cuando identifique el rostro, este marcara o dirá a quién pertenece el rostro. Es solo una acción y no depende de otra.
 
 * No Episódico: Es no episódico, ya que su único trabajo o labor es reconocer el rostro y a quien le pertenece, si es que pertenece o no.
 
