@@ -1,4 +1,5 @@
 Imagen frontal
 ![](https://github.com/Klisman28/Detecci-n-Facial/blob/master/Picture/Imagen1.jpg?raw=true)
 
-Dimensionar de imagen con escala de gris.
+Imagen redimensionada con escala de gris.
+![](https://raw.githubusercontent.com/Klisman28/Detecci-n-Facial/master/Picture/rostro1.bmp)
