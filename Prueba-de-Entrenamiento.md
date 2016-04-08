@@ -3,3 +3,5 @@ Imagen frontal
 
 Imagen redimensionada con escala de gris.
 ![](https://raw.githubusercontent.com/Klisman28/Detecci-n-Facial/master/Picture/rostro1.bmp)
+
+Y así sucesivamente hasta la imagen numero 5.
